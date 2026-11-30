@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "988018160562",
+    "project_id": "proyectofinal-98a0f",
+    "storage_bucket": "proyectofinal-98a0f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:988018160562:android:6e3206a439b8a4ab8f6aab",
+        "android_client_info": {
+          "package_name": "com.sicor.sicor"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzqfxptDyqgrLbYXQYtGecTxVF9Bzbrpg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
