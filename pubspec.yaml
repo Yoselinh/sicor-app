@@ -1,0 +1,73 @@
+name: sicor
+description: Sistema Inteligente de Control de Recursos - SICOR
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Firebase
+  firebase_core: ^3.6.0
+  cloud_firestore: ^5.4.0
+  firebase_auth: ^5.3.0
+  firebase_messaging: ^15.1.0
+
+  # Estado - Riverpod
+  flutter_riverpod: ^2.5.1
+
+  # Navegación
+  go_router: ^14.2.7
+
+  # Escáner QR / Barcode
+  mobile_scanner: ^5.2.3
+  qr_flutter: ^4.1.0
+  barcode_widget: ^2.0.4
+  http: ^1.2.1
+
+  # Gráficas
+  fl_chart: ^0.69.0
+
+  # PDF y exportación
+  pdf: ^3.11.1
+  excel: ^4.0.6
+  printing: ^5.13.1
+  share_plus: ^10.0.2
+  path_provider: ^2.1.4
+
+  # Utilidades
+  connectivity_plus: ^6.0.5
+  intl: ^0.19.0
+  uuid: ^4.4.2
+  image_picker: ^1.1.2
+  cupertino_icons: ^1.0.8
+
+  # IA - Adjuntos (documentos e imágenes)
+  file_picker: ^8.1.2
+  archive: ^3.6.1
+  url_launcher: ^6.3.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/logo.png"
+  adaptive_icon_background: "#0D1B2A"
+  adaptive_icon_foreground: "assets/images/logo.png"
+  web:
+    generate: false
+  windows:
+    generate: false
